@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!-- Character Encoding -->
+    <meta charset="UTF-8">
+
+    <!-- Responsive Design -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Website Title -->
+    <title>Kanban Task Board</title>
+
+    <!-- CSS File Connect -->
+    <link rel="stylesheet" href="src/css/style.css">
+
+</head>
+
+<body>
+
+    <!-- =====================================
+         Header Section
+    ====================================== -->
+
+    <header class="header">
+
+        <!-- Project Title -->
+        <h1>Kanban Task Board</h1>
+
+        <!-- Add Task Button -->
+        <button id="addTaskButton">
+            + Add Task
+        </button>
+
+    </header>
+
+    <!-- =====================================
+         Main Board Section
+    ====================================== -->
+
+    <main class="board">
+
+        <!-- =====================================
+             To Do Column
+        ====================================== -->
+
+        <section class="column">
+
+            <div class="column-header">
+                <h2>To Do</h2>
+            </div>
+
+            <div id="todoTasks" class="task-area">
+
+            </div>
+
+        </section>
+
+        <!-- =====================================
+             In Progress Column
+        ====================================== -->
+
+        <section class="column">
+
+            <div class="column-header">
+                <h2>In Progress</h2>
+            </div>
+
+            <div id="inProgressTasks" class="task-area">
+
+            </div>
+
+        </section>
+
+        <!-- =====================================
+             Review Column
+        ====================================== -->
+
+        <section class="column">
+
+            <div class="column-header">
+                <h2>Review</h2>
+            </div>
+
+            <div id="reviewTasks" class="task-area">
+
+            </div>
+
+        </section>
+
+        <!-- =====================================
+             Done Column
+        ====================================== -->
+
+        <section class="column">
+
+            <div class="column-header">
+                <h2>Done</h2>
+            </div>
+
+            <div id="doneTasks" class="task-area">
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- =====================================
+         Add Task Modal
+    ====================================== -->
+
+    <div id="taskModal" class="modal">
+
+        <div class="modal-content">
+
+            <h2>Add New Task</h2>
+
+            <!-- Task Title -->
+
+            <label for="taskTitle">
+                Task Title
+            </label>
+
+            <input type="text" id="taskTitle" placeholder="Enter Task Title">
+
+            <!-- Description -->
+
+            <label for="taskDescription">
+                Description
+            </label>
+
+            <textarea id="taskDescription" placeholder="Enter Task Description">
+            </textarea>
+
+            <!-- Priority -->
+
+            <label for="taskPriority">
+                Priority
+            </label>
+
+            <select id="taskPriority">
+
+                <option value="Low">
+                    Low
+                </option>
+
+                <option value="Medium">
+                    Medium
+                </option>
+
+                <option value="High">
+                    High
+                </option>
+
+            </select>
+
+            <!-- Status -->
+
+            <label for="taskStatus">
+                Status
+            </label>
+
+            <select id="taskStatus">
+
+                <option value="todoTasks">
+                    To Do
+                </option>
+
+                <option value="inProgressTasks">
+                    In Progress
+                </option>
+
+                <option value="reviewTasks">
+                    Review
+                </option>
+
+                <option value="doneTasks">
+                    Done
+                </option>
+
+            </select>
+
+            <!-- Buttons -->
+
+            <div class="modal-buttons">
+
+                <button id="saveTaskButton">
+                    Save Task
+                </button>
+
+                <button id="closeModalButton">
+                    Cancel
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- JavaScript File Connect -->
+
+    <script src="src/js/script.js"></script>
+
+</body>
+
+</html>

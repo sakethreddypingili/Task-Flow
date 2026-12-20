@@ -1,0 +1,361 @@
+/* ==========================================
+   Default Settings
+   Sab elements ka margin aur padding reset
+========================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ==========================================
+   Body Styling
+========================================== */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fc;
+    min-height: 100vh;
+}
+
+/* ==========================================
+   Header Styling
+========================================== */
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px 40px;
+
+    background-color: white;
+
+    box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.header h1 {
+    color: #1e293b;
+}
+
+/* ==========================================
+   Add Task Button
+========================================== */
+
+#addTaskButton {
+    background-color: #2563eb;
+    color: white;
+
+    border: none;
+
+    padding: 12px 20px;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    font-size: 16px;
+
+    transition: 0.3s;
+}
+
+#addTaskButton:hover {
+    background-color: #1d4ed8;
+}
+
+/* ==========================================
+   Main Board Layout
+========================================== */
+
+.board {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 20px;
+
+    padding: 20px;
+}
+
+/* ==========================================
+   Column Styling
+========================================== */
+
+.column {
+    background-color: #dfe5ee;
+
+    border-radius: 12px;
+
+    padding: 15px;
+
+    min-height: 600px;
+}
+
+/* ==========================================
+   Column Header
+========================================== */
+
+.column-header {
+    background-color: #334155;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 15px;
+
+    border-radius: 10px;
+
+    margin-bottom: 15px;
+}
+
+/* ==========================================
+   Task Area
+========================================== */
+
+.task-area {
+    min-height: 500px;
+}
+
+/* ==========================================
+   Task Card Styling
+========================================== */
+
+.task-card {
+    background-color: white;
+
+    padding: 15px;
+
+    border-radius: 10px;
+
+    margin-bottom: 10px;
+
+    box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.1);
+
+    cursor: grab;
+}
+
+.task-card h3 {
+    color: #1e293b;
+
+    margin-bottom: 10px;
+}
+
+.task-card p {
+    color: #475569;
+
+    margin-bottom: 10px;
+}
+
+/* ==========================================
+   Edit Button
+========================================== */
+
+.editButton {
+
+    background-color: orange;
+
+    color: white;
+
+    border: none;
+
+    padding: 8px 12px;
+
+    border-radius: 5px;
+
+    cursor: pointer;
+
+    margin-right: 5px;
+}
+
+/* ==========================================
+   Delete Button
+========================================== */
+
+.deleteButton {
+
+    background-color: red;
+
+    color: white;
+
+    border: none;
+
+    padding: 8px 12px;
+
+    border-radius: 5px;
+
+    cursor: pointer;
+}
+
+/* ==========================================
+   Modal Background
+========================================== */
+
+.modal {
+
+    display: none;
+
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background-color: rgba(0, 0, 0, 0.5);
+
+    justify-content: center;
+
+    align-items: center;
+}
+
+/* ==========================================
+   Modal Box
+========================================== */
+
+.modal-content {
+
+    background-color: white;
+
+    width: 400px;
+
+    padding: 25px;
+
+    border-radius: 10px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 10px;
+}
+
+.modal-content h2 {
+
+    text-align: center;
+
+    margin-bottom: 10px;
+}
+
+/* ==========================================
+   Input Fields
+========================================== */
+
+.modal-content input,
+.modal-content textarea,
+.modal-content select {
+
+    padding: 10px;
+
+    border: 1px solid #cbd5e1;
+
+    border-radius: 5px;
+
+    outline: none;
+}
+
+.modal-content textarea {
+
+    height: 100px;
+
+    resize: none;
+}
+
+/* ==========================================
+   Modal Buttons
+========================================== */
+
+.modal-buttons {
+
+    display: flex;
+
+    gap: 10px;
+
+    margin-top: 10px;
+}
+
+/* Save Button */
+
+#saveTaskButton {
+
+    flex: 1;
+
+    background-color: green;
+
+    color: white;
+
+    border: none;
+
+    padding: 10px;
+
+    border-radius: 5px;
+
+    cursor: pointer;
+}
+
+/* Cancel Button */
+
+#closeModalButton {
+
+    flex: 1;
+
+    background-color: red;
+
+    color: white;
+
+    border: none;
+
+    padding: 10px;
+
+    border-radius: 5px;
+
+    cursor: pointer;
+}
+
+/* ==========================================
+   Drag & Drop Effects
+========================================== */
+
+.dragging {
+
+    opacity: 0.5;
+}
+
+.drag-over {
+
+    background-color: #cbd5e1;
+}
+
+/* ==========================================
+   Mobile Responsive Design
+========================================== */
+
+@media (max-width: 1000px) {
+
+    .board {
+
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+
+    .board {
+
+        grid-template-columns: 1fr;
+    }
+
+    .header {
+
+        flex-direction: column;
+
+        gap: 10px;
+    }
+
+    .modal-content {
+
+        width: 90%;
+    }
+}
